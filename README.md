@@ -1,4 +1,4 @@
 # my-first-project
 
-This my first project
-gg
+This is my first project
+
